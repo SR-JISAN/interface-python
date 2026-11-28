@@ -1,8 +1,6 @@
 
 from abc import ABC, abstractmethod
 
-
-# Interface
 class ParkingInterface(ABC):
 
     @abstractmethod
@@ -17,8 +15,6 @@ class ParkingInterface(ABC):
     def can_use_charging_bay(self):
         pass
 
-
-# Bike Implementation
 class Bike(ParkingInterface):
 
     def get_vehicle_type(self):
@@ -30,8 +26,6 @@ class Bike(ParkingInterface):
     def can_use_charging_bay(self):
         return False
 
-
-# Car Implementation
 class Car(ParkingInterface):
 
     def get_vehicle_type(self):
@@ -43,8 +37,6 @@ class Car(ParkingInterface):
     def can_use_charging_bay(self):
         return False
 
-
-# Electric Vehicle Implementation
 class ElectricCar(ParkingInterface):
 
     def get_vehicle_type(self):
@@ -57,7 +49,6 @@ class ElectricCar(ParkingInterface):
         return True
 
 
-# Interactive Parking System
 def parking_system():
 
     vehicles = {
