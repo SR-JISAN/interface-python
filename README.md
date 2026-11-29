@@ -1,24 +1,71 @@
- I spent some time learning about **Interfaces and Abstract Base Classes (ABC) in Python**.
+# Python OOP Practice
 
-I explored how interfaces work as a contract that ensures every implementing class follows a common set of rules.
+This repository contains my hands-on practice with Object-Oriented Programming (OOP) concepts in Python.
 
-For practice, I built a simple Vehicle System using Python's `ABC` module, where classes like Jeep and Bike must implement required methods such as `get_wheels()`, `get_engine()`, and `get_steering()`.
+The goal is to understand how different OOP concepts work through small, practical projects rather than just learning the theory.
 
-One thing I found interesting is how Python prevents object creation when a required abstract method is missing.
+## Projects
 
-Always learning and improving.
+### 1. Vehicle System – Interfaces & Abstract Base Classes
 
-#Python #OOP #SoftwareDevelopment #Learning
+A simple Vehicle System built using Python's `ABC` module.
 
+**Classes:**
+- Jeep
+- Bike
 
+**Key concepts:**
+- Abstract Base Classes (ABC)
+- Abstract Methods
+- Inheritance
+- Method Implementation
 
-Recently, I worked on a small Python project called Smart Parking Gate System.
+The abstract vehicle class defines a common structure that every vehicle must follow.
 
-The goal was to explore how Abstract Base Classes (ABC) can help maintain a consistent structure across different classes.
+Required methods include:
+- `get_wheels()`
+- `get_engine()`
+- `get_steering()`
 
-I implemented a Parking Interface for Bike, Car, and Electric Car, with separate parking fee calculations and charging bay access.
+I also explored how Python prevents object creation when a class does not implement all required abstract methods.
 
-It was a good hands-on exercise to understand abstraction, inheritance, and polymorphism in a practical scenario.
+### 2. Smart Parking Gate System
 
+A small project designed to explore abstraction, inheritance, and polymorphism through a parking management scenario.
 
-#Python #OOP #Abstraction #SoftwareDevelopment
+**Vehicle Types:**
+- Bike
+- Car
+- Electric Car
+
+**Features:**
+- Separate parking fee calculations.
+- Common parking interface.
+- Electric vehicle charging bay access.
+- Different implementations for different vehicle types.
+
+This project helped me understand how different classes can follow a common structure while implementing their own behaviors.
+
+## Concepts Practiced
+
+- Object-Oriented Programming (OOP)
+- Abstract Base Classes (ABC)
+- Interfaces and Abstract Methods
+- Inheritance
+- Polymorphism
+- Method Overriding
+
+## Technologies Used
+
+- Python
+- Python `abc` Module
+
+## Learning Outcome
+
+Through these projects, I gained a better understanding of how abstract classes define common rules, how inheritance helps organize code, and how polymorphism allows different objects to implement the same methods in different ways.
+
+I am continuing to improve my Python and OOP fundamentals through practical exercises.
+
+---
+
+**Author:** Jisan
